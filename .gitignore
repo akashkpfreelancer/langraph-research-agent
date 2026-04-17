@@ -1,0 +1,17 @@
+.env
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+.ruff_cache/
+checkpoints.db
+calibration.cache
+*.engine
+*.pt
+*.onnx
+node_modules/
+.next/
